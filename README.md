@@ -120,6 +120,7 @@ You can find the latest [products using OpenUSD on openusd.org](https://openusd.
 - [fspy-USD](https://github.com/Vochsel/fspy-USD) – Converts fSpy camera matching file to USD.
 - [gltf2usd](https://github.com/kcoley/gltf2usd) – glTF to USD converter with ARKit/USDZ support.
 - [guc](https://github.com/pablode/guc) – glTF to USD converter that boasts near-lossless material translation via MaterialX.
+- [Mint GLB to USDZ Converter](https://mint.gg/glb-to-usdz) – Browser converter from GLB or glTF to a static USDZ for AR Quick Look; keeps meters, Y-up and metallic-roughness materials, and runs locally without uploads.
 - [Omniverse Asset Converter](https://docs.omniverse.nvidia.com/extensions/latest/ext_asset-converter.html) – Python API and microservice for converting FBX/glTF/OBJ to USD.
 - [ptc2usd](https://github.com/simpassi/ptc2usd) – Converts Pixar's PTC and Houdini JSON point clouds to USD.
 - [USD Exchange SDK](https://github.com/NVIDIA-Omniverse/usd-exchange) – Accelerates OpenUSD adoption by helping developers design, build, and test their own USD I/O solutions.
