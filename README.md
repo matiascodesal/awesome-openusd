@@ -113,6 +113,7 @@ You can find the latest [products using OpenUSD on openusd.org](https://openusd.
 - [BowerBot](https://github.com/binary-core-llc/bowerbot) – Open-source AI agent that assembles production-correct OpenUSD scenes from natural language. ASWF-compliant hierarchy, MaterialX materials, lighting, and validation. [Demo](https://youtu.be/dXYdiJi2lXU)
 - [Primvaria](https://github.com/drscaon/primvaria) – Procedural generators of physics-ready OpenUSD assets for robot learning: grains, cloth, cables, fasteners and battery cells, with standard UsdPhysics schemas, per-instance variation recorded as ground truth, and checks in MuJoCo and Blender. Runs on CPU. [Demo](https://primvaria.com/#demo)
 - [Robot Reel](https://github.com/noteflowai/robot-reel) – Exports recorded Newton, Genesis and digital-twin simulations to animated OpenUSD, and reads every time sample back against the source data. [Demo](https://noteflowai.github.io/robot-reel/cloth/)
+- [site-twin](https://github.com/yu-ken0207/site-twin) – Builds SimReady OpenUSD scenes of a real place from a robot's lidar or phone capture, and measures how close a scene is to the place: how many centimetres the boundaries the robot's lidar finds in the scene are from those found on the spot, beside a real-to-real baseline. Includes a spec for scenes of real places and a real office as sample data. [Demo](https://yu-ken0207.github.io/site-twin/)
 
 ### Converters & File Format Plugins
 
