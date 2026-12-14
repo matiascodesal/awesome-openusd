@@ -108,6 +108,8 @@ You can find the latest [products using OpenUSD on openusd.org](https://openusd.
 - [Multiverse](https://j-cube.jp/solutions/multiverse/) – Non-destructive import/editing of USD for Maya and other DCCs.
 - [Unity USD Toolkit](https://github.com/Unity-Technologies/com.unity.usd-toolkit) – Unity package for reading and writing OpenUSD stages at runtime and in the Editor. *(experimental)*
 
+- [Rhino to Octane Sync](https://github.com/ChihyuTsai-Oli/LoopFlow_Rhino-to-Octane-Sync) – Exports Rhino geometry as USDZ for OctaneRender, with separate commands for cameras and point positions.
+
 ### AI & Simulation
 
 - [BowerBot](https://github.com/binary-core-llc/bowerbot) – Open-source AI agent that assembles production-correct OpenUSD scenes from natural language. ASWF-compliant hierarchy, MaterialX materials, lighting, and validation. [Demo](https://youtu.be/dXYdiJi2lXU)
