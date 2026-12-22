@@ -231,4 +231,4 @@ See also [First Steps](#first-steps) for beginner-friendly learning paths.
 
 - [AOUSD Forum](https://forum.aousd.org/) – The main place to ask questions and get help with OpenUSD.
 - [usd-interest Google Group](https://groups.google.com/g/usd-interest) – Search through years of archived USD questions.
-- [ASWF USD Working Group](https://github.com/AcademySoftwareFoundation/wg-usd) – Information about the ASWF USD Working Group.
+- [Alliance for OpenUSD (AOUSD)](https://aousd.org/) – Home of the OpenUSD working groups (formerly the ASWF USD Working Group).
