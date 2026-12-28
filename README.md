@@ -126,6 +126,7 @@ You can find the latest [products using OpenUSD on openusd.org](https://openusd.
 - [USD Exchange SDK](https://github.com/NVIDIA-Omniverse/usd-exchange) – Accelerates OpenUSD adoption by helping developers design, build, and test their own USD I/O solutions.
 - [usdat](https://github.com/dreamworksanimation/dwa_usd_plugins/tree/master/pxr/usd/plugin/usdat) – A FileFormat plugin from DreamWorks Animation that enables working with templating in USD files.
 - [mujoco-usd-converter](https://github.com/newton-physics/mujoco-usd-converter) – A MuJoCo to OpenUSD data converter.
+- [usdz-floorplan](https://github.com/trenox1980/usdz-floorplan) – Converts Apple RoomPlan USDZ room scans to dimensioned 2D floor plans in DXF and SVG.
 
 ### Hydra & Render Delegates
 
